@@ -1,0 +1,89 @@
+{
+  "id": "/",
+  "name": "🐰 粥粥的工作台",
+  "short_name": "粥粥的工作台",
+  "description": "粥粥的专属多功能打卡工作台：总览、新闻、学习、英语、饮食、运动、睡眠、穿搭、宠物成长屋一站式管理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#fff8f8",
+  "theme_color": "#f4a4a4",
+  "categories": [
+    "lifestyle",
+    "productivity",
+    "health",
+    "education"
+  ],
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "英语打卡",
+      "short_name": "英语",
+      "description": "快速进入英语打卡",
+      "url": "/index.html?section=english",
+      "icons": [
+        {
+          "src": "icons/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "宠物小屋",
+      "short_name": "宠物",
+      "description": "快速进入宠物小屋",
+      "url": "/index.html?section=rabbit",
+      "icons": [
+        {
+          "src": "icons/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "学习代办",
+      "short_name": "学习",
+      "description": "快速进入学习代办",
+      "url": "/index.html?section=study",
+      "icons": [
+        {
+          "src": "icons/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
